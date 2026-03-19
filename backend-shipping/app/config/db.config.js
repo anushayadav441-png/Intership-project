@@ -1,6 +1,5 @@
+require('dotenv').config();
+
 module.exports = {
-  HOST: "localhost",
-  USER: "root",
-  PASSWORD: "4T3ASEQ1Eu3S",
-  DB: "dbshipping",
+  url: process.env.MONGODB_URI
 };
